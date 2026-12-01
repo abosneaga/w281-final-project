@@ -1,0 +1,22 @@
+# Scientific stack for data analysis/wrangling
+numpy
+scipy
+pandas
+tqdm
+
+# Computer Vision libraries
+pillow
+opencv-python
+
+# Plotting/visualization
+matplotlib
+seaborn
+
+# Classical ML + CV
+scikit-image
+scikit-learn
+
+# DL + Hyperparameter Tuning
+torch
+optuna
+transformers
